@@ -49,6 +49,6 @@ However, because many vendor offerings are built on top of services hosted by
 popular cloud providers, it's worth understanding the capabilities of those
 services.
 
-[This page](comparing-foundational-IDP-services.md) contains an informal
+[This page](comparing-foundational-idp-services) contains an informal
 comparison of IDP-related services provided
 by Amazon AWS and Microsoft Azure.
