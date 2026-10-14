@@ -2,6 +2,8 @@
 
 Every lab needs a notebook: a scratchpad for tracking work in progress, sharing ideas, and getting feedback from teammates.
 
+![notebook](assets/notebook.jpeg)
+
 This space is an experiment: would a wiki be an effective format for an NPL notebook?
 
 Its purpose is to provide a mechanism for sharing working notes, unofficial one-pagers, weird ideas, and other artifacts that may be useful beyond the boundaries of our individual projects and sprints.
