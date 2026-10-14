@@ -2,7 +2,7 @@
 
 **Research**
 - [Data sharing](data_sharing)
-- [IDP OCR](idp_ocr)
+- [IDP vs OCR](idp-vs-ocr)
 
 **Scratchpad**
 - [Comparing foundational IDP services](comparing-foundational-idp-services)
