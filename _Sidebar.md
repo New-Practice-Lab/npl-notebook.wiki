@@ -1,8 +1,9 @@
 # NPL Notebook
 
 **Research**
-- [Data Sharing](data_sharing)
+- [Data sharing](data_sharing)
 - [IDP OCR](idp_ocr)
 
 **Scratchpad**
-- [Tax Units](tax_units)
+- [Comparing foundational IDP services](comparing-foundational-idp-services)
+- [Tax units](tax_units)
